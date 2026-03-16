@@ -1,0 +1,426 @@
+{
+  "info": {
+    "_postman_id": "e455c615-6e03-46e7-991d-e9a40a835924",
+    "name": "cart",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51837939",
+    "_collection_link": "https://go.postman.co/collection/51837939-e455c615-6e03-46e7-991d-e9a40a835924?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "usuario_todos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:4000/users",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuario_ID",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/users/69b49f23040721391144b8e7",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "users",
+            "69b49f23040721391144b8e7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuario_crear",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"jhon Doe5\",\r\n    \"email\": \"john.doe5@example.com\",\r\n    \"age\": 30\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/users",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuario_actualizar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"jhon Doe10\",\r\n    \"email\": \"john.doe10@example.com\",\r\n    \"age\": 40\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/users/69b847aed1a16816f5417ef9",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "users",
+            "69b847aed1a16816f5417ef9"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "carrito_usuario_id",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/cart/69b49f23040721391144b8e7",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "cart",
+            "69b49f23040721391144b8e7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "carrito_crear",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"usuarioId\": \"69b49f23040721391144b8e7\",\r\n    \"productoId\": \"69b49f8e040721391144b8ee\",\r\n    \"cantidad\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/cart/add/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "cart",
+            "add",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "carrito_actualizar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"usuarioId\": \"69b49f23040721391144b8e7\",\r\n    \"productoId\": \"69b49f8e040721391144b8ee\",\r\n    \"cantidad\": 5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/cart/add",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "cart",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "producto_crear",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Zapatillas Salomon\",\r\n    \"descripcion\": \"Running, talle 40\",\r\n    \"precio\": 150.99,\r\n    \"stock\": 10,\r\n    \"categoria\": \"calzado\",\r\n    \"imagen\": \"https://imagen.url/foto.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/products",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "carrito_borrar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"usuarioId\": \"69b49f23040721391144b8e7\",\r\n    \"productoId\": \"69b49f8e040721391144b8ee\",\r\n    \"cantidad\": 5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/cart/clear/69b84d3cd1a16816f5417f00",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "cart",
+            "clear",
+            "69b84d3cd1a16816f5417f00"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "producto_todos",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Zapatillas Nike\",\r\n    \"descripcion\": \"Running, talle 42\",\r\n    \"precio\": 150.99,\r\n    \"stock\": 10,\r\n    \"categoria\": \"calzado\",\r\n    \"imagen\": \"https://imagen.url/foto.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/products",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "producto_actualizar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Zapatillas Reebok\",\r\n    \"descripcion\": \"Running, talle 40\",\r\n    \"precio\": 139.99,\r\n    \"stock\": 10,\r\n    \"categoria\": \"calzado\",\r\n    \"imagen\": \"https://imagen.url/foto.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/products/69b49f8e040721391144b8ee",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "products",
+            "69b49f8e040721391144b8ee"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "producto_borrar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Zapatillas Salomon\",\r\n    \"descripcion\": \"Running, talle 40\",\r\n    \"precio\": 150.99,\r\n    \"stock\": 10,\r\n    \"categoria\": \"calzado\",\r\n    \"imagen\": \"https://imagen.url/foto.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:4000/products/69b4843505e052e714156ec3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "4000",
+          "path": [
+            "products",
+            "69b4843505e052e714156ec3"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
